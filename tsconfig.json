@@ -1,0 +1,21 @@
+{
+  "compilerOptions": {
+    // 核心：编译目标（ES6 原生语法）+ 模块系统（适配 Node）
+    "module": "CommonJS",
+    "target": "ES6",
+
+    // 核心：开启严格类型检查（测试 TS 原生语法的关键）
+    "strict": true,
+
+    // 辅助：跳过第三方库检查 + 模块兼容
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+
+    // 辅助：编译输出目录（可选，但方便查看编译后的 JS）
+    "outDir": "./dist"
+  },
+  // 只检测 src 目录下的 TS 文件（聚焦自己写的测试代码）
+  "include": ["./src/**/*"],
+  // 排除依赖目录，避免无关检测
+  "exclude": ["node_modules"]
+}

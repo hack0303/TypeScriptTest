@@ -1,0 +1,25 @@
+{
+  "name": "typescripttest",
+  "version": "1.0.0",
+  "description": "TypeScriptTest",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/hack0303/TypeScriptTest.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/hack0303/TypeScriptTest/issues"
+  },
+  "homepage": "https://github.com/hack0303/TypeScriptTest#readme",
+  "devDependencies": {
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  }
+}
